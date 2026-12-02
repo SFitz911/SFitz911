@@ -347,7 +347,26 @@ And with a name like Sean Patrick Fitzgerald, my favorite brew is naturally a Gu
 Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its own repo. They are learning work, kept separate from the production projects above, and grouped here by skill area.
 
 <!-- NEXTWORK-LEARNING:START -->
-**6 projects** · ✅ completed · 🟡 partially completed (needs a paid account, hardware, or a sign-in) · 📝 documented only · Full index: [nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
+**20 projects** · ✅ completed · 🟡 partially completed (needs a paid account, hardware, or a sign-in) · 📝 documented only · Full index: [nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
+
+<details><summary><b>Local LLMs (Ollama)</b> (1)</summary>
+
+| Project | Status |
+|---|---|
+| [Build a RAG API with FastAPI](https://github.com/SFitz911/nextwork-build-a-rag-api-with-fastapi) | ✅ |
+
+</details>
+
+<details><summary><b>Git & GitHub</b> (4)</summary>
+
+| Project | Status |
+|---|---|
+| [Learn Git Fundamentals](https://github.com/SFitz911/nextwork-learn-git-fundamentals) | ✅ |
+| [Git Undo, Recovery, and Debugging](https://github.com/SFitz911/nextwork-git-undo-recovery-and-debugging) | ✅ |
+| [Git Branching and Rebasing](https://github.com/SFitz911/nextwork-git-branching-and-rebasing) | ✅ |
+| [Git Pull Requests and Merging](https://github.com/SFitz911/nextwork-git-pull-requests-and-merging) | ✅ |
+
+</details>
 
 <details><summary><b>System Design & Kubernetes</b> (6)</summary>
 
@@ -359,6 +378,29 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 | [Set Up Kubernetes Deployment](https://github.com/SFitz911/nextwork-set-up-kubernetes-deployment) | 🟡 |
 | [Create Kubernetes Manifests](https://github.com/SFitz911/nextwork-create-kubernetes-manifests) | 🟡 |
 | [Deploy Backend with Kubernetes](https://github.com/SFitz911/nextwork-deploy-backend-with-kubernetes) | 🟡 |
+
+</details>
+
+<details><summary><b>Cloud & AWS Networking</b> (8)</summary>
+
+| Project | Status |
+|---|---|
+| [Build a Virtual Private Cloud](https://github.com/SFitz911/nextwork-build-a-virtual-private-cloud) | 🟡 |
+| [VPC Traffic Flow and Security](https://github.com/SFitz911/nextwork-vpc-traffic-flow-and-security) | 🟡 |
+| [Creating a Private Subnet](https://github.com/SFitz911/nextwork-creating-a-private-subnet) | 🟡 |
+| [Launching VPC Resources](https://github.com/SFitz911/nextwork-launching-vpc-resources) | 🟡 |
+| [Testing VPC Connectivity](https://github.com/SFitz911/nextwork-testing-vpc-connectivity) | 🟡 |
+| [VPC Peering](https://github.com/SFitz911/nextwork-vpc-peering) | 🟡 |
+| [VPC Monitoring with Flow Logs](https://github.com/SFitz911/nextwork-vpc-monitoring-with-flow-logs) | 🟡 |
+| [Access S3 from a VPC](https://github.com/SFitz911/nextwork-access-s3-from-a-vpc) | 🟡 |
+
+</details>
+
+<details><summary><b>AWS Chatbots (Amazon Lex)</b> (1)</summary>
+
+| Project | Status |
+|---|---|
+| [Welcome to the Lex Chatbot series!](https://github.com/SFitz911/nextwork-welcome-to-the-lex-chatbot-series) | ✅ |
 
 </details>
 

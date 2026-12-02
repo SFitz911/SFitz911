@@ -347,11 +347,20 @@ And with a name like Sean Patrick Fitzgerald, my favorite brew is naturally a Gu
 Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its own repo. They are learning work, kept separate from the production projects above, and grouped here by skill area.
 
 <!-- NEXTWORK-LEARNING:START -->
-### System Design & Kubernetes
+**6 projects** · ✅ completed · 🟡 partially completed (needs a paid account, hardware, or a sign-in) · 📝 documented only · Full index: [nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
 
-| Project | What I built | Status |
-|---|---|---|
-| [nextwork-url-shortener-system-design](https://github.com/SFitz911/nextwork-url-shortener-system-design) | URL shortener: Flask API + PostgreSQL + Redis cache-aside + rate limiting on Docker Compose | ✅ Completed |
+<details><summary><b>System Design & Kubernetes</b> (6)</summary>
+
+| Project | Status |
+|---|---|
+| [URL Shortener System Design](https://github.com/SFitz911/nextwork-url-shortener-system-design) | ✅ |
+| [Break a Distributed System on Purpose](https://github.com/SFitz911/nextwork-break-a-distributed-system-on-purpose) | ✅ |
+| [Launch a Kubernetes Cluster](https://github.com/SFitz911/nextwork-launch-a-kubernetes-cluster) | 🟡 |
+| [Set Up Kubernetes Deployment](https://github.com/SFitz911/nextwork-set-up-kubernetes-deployment) | 🟡 |
+| [Create Kubernetes Manifests](https://github.com/SFitz911/nextwork-create-kubernetes-manifests) | 🟡 |
+| [Deploy Backend with Kubernetes](https://github.com/SFitz911/nextwork-deploy-backend-with-kubernetes) | 🟡 |
+
+</details>
 
 <!-- NEXTWORK-LEARNING:END -->
 

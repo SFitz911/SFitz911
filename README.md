@@ -347,13 +347,116 @@ And with a name like Sean Patrick Fitzgerald, my favorite brew is naturally a Gu
 Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its own repo. They are learning work, kept separate from the production projects above, and grouped here by skill area.
 
 <!-- NEXTWORK-LEARNING:START -->
-**20 projects** · ✅ completed · 🟡 partially completed (needs a paid account, hardware, or a sign-in) · 📝 documented only · Full index: [nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
+**114 projects** · ✅ completed · 🟡 partially completed (needs a paid account, hardware, or a sign-in) · 📝 documented only · Full index: [nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
 
-<details><summary><b>Local LLMs (Ollama)</b> (1)</summary>
+<details><summary><b>AI Agents & MCP</b> (4)</summary>
 
 | Project | Status |
 |---|---|
+| [Set Up Hermes Agent for Free](https://github.com/SFitz911/nextwork-set-up-hermes-agent-for-free) | ✅ |
+| [Give Hermes Agent Powers with MCP](https://github.com/SFitz911/nextwork-give-hermes-agent-powers-with-mcp) | 🟡 |
+| [Create a Docker Container using Cursor](https://github.com/SFitz911/nextwork-create-a-docker-container-using-cursor) | 🟡 |
+| [Design to Code: Paper + Claude Code via MCP](https://github.com/SFitz911/nextwork-design-to-code-paper-plus-claude-code-via-mcp) | 📝 |
+
+</details>
+
+<details><summary><b>Claude Code</b> (7)</summary>
+
+| Project | Status |
+|---|---|
+| [Build a Claude Video Research Agent](https://github.com/SFitz911/nextwork-build-a-claude-video-research-agent) | 📝 |
+| [Get Started with Claude Code](https://github.com/SFitz911/nextwork-get-started-with-claude-code) | 📝 |
+| [Explore Claude.ai, Code, and Cowork](https://github.com/SFitz911/nextwork-explore-claude-ai-code-and-cowork) | 📝 |
+| [Build a Jev Model Router for Claude Code](https://github.com/SFitz911/nextwork-build-a-jev-model-router-for-claude-code) | 📝 |
+| [Improve AI Answers with /grill-me](https://github.com/SFitz911/nextwork-improve-ai-answers-with-grill-me) | 📝 |
+| [Build an AI Second Brain with Claude Code](https://github.com/SFitz911/nextwork-build-an-ai-second-brain-with-claude-code) | 📝 |
+| [Automate Your AI Second Brain](https://github.com/SFitz911/nextwork-automate-your-ai-second-brain) | 📝 |
+
+</details>
+
+<details><summary><b>Claude for Work & Life</b> (10)</summary>
+
+| Project | Status |
+|---|---|
+| [Automating Google Workspace with Claude](https://github.com/SFitz911/nextwork-automating-google-workspace-with-claude) | 📝 |
+| [Build a Workspace Agent with Claude](https://github.com/SFitz911/nextwork-build-a-workspace-agent-with-claude) | 📝 |
+| [Automate Your Email Briefing with Claude](https://github.com/SFitz911/nextwork-automate-your-email-briefing-with-claude) | 📝 |
+| [Build an AI Meeting Prep Assistant](https://github.com/SFitz911/nextwork-build-an-ai-meeting-prep-assistant) | 📝 |
+| [Build a Dashboard with Claude Artifacts](https://github.com/SFitz911/nextwork-build-a-dashboard-with-claude-artifacts) | 📝 |
+| [Intro to Linear Agents + Claude](https://github.com/SFitz911/nextwork-intro-to-linear-agents-plus-claude) | 📝 |
+| [Getting Started with Claude AI](https://github.com/SFitz911/nextwork-getting-started-with-claude-ai) | 📝 |
+| [Tailor Your Resume with Claude Dispatch](https://github.com/SFitz911/nextwork-tailor-your-resume-with-claude-dispatch) | 📝 |
+| [Build a Fitness Coach with Claude](https://github.com/SFitz911/nextwork-build-a-fitness-coach-with-claude) | 📝 |
+| [Build a Calorie Tracker with Claude](https://github.com/SFitz911/nextwork-build-a-calorie-tracker-with-claude) | 📝 |
+
+</details>
+
+<details><summary><b>AI Solutions Engineering</b> (8)</summary>
+
+| Project | Status |
+|---|---|
+| [Connect the Triage Workflow to Linear](https://github.com/SFitz911/nextwork-connect-the-triage-workflow-to-linear) | 📝 |
+| [Build an AI Triage Control Room](https://github.com/SFitz911/nextwork-build-an-ai-triage-control-room) | 📝 |
+| [Deploy Linear Triage to Cloud Run](https://github.com/SFitz911/nextwork-deploy-linear-triage-to-cloud-run) | 📝 |
+| [Observe Agent Workflows with Langfuse](https://github.com/SFitz911/nextwork-observe-agent-workflows-with-langfuse) | 📝 |
+| [Use Linear and GitHub to Ship AI Fixes](https://github.com/SFitz911/nextwork-use-linear-and-github-to-ship-ai-fixes) | 📝 |
+| [Route AI Requests with LiteLLM](https://github.com/SFitz911/nextwork-route-ai-requests-with-litellm) | 📝 |
+| [Run a Stateful Agent on Agent Substrate](https://github.com/SFitz911/nextwork-run-a-stateful-agent-on-agent-substrate) | 📝 |
+| [Build a Jev-Gated Inbox Autopilot](https://github.com/SFitz911/nextwork-build-a-jev-gated-inbox-autopilot) | 📝 |
+
+</details>
+
+<details><summary><b>Local LLMs (Ollama)</b> (2)</summary>
+
+| Project | Status |
+|---|---|
+| [Run Ollama On Your Own Machine](https://github.com/SFitz911/nextwork-run-ollama-on-your-own-machine) | ✅ |
 | [Build a RAG API with FastAPI](https://github.com/SFitz911/nextwork-build-a-rag-api-with-fastapi) | ✅ |
+
+</details>
+
+<details><summary><b>Everyday AI (ChatGPT, Gemini, Grok, n8n)</b> (15)</summary>
+
+| Project | Status |
+|---|---|
+| [Automate Your Calendar with AI](https://github.com/SFitz911/nextwork-automate-your-calendar-with-ai) | 📝 |
+| [Getting Started with ChatGPT](https://github.com/SFitz911/nextwork-getting-started-with-chatgpt) | 📝 |
+| [Automating daily tasks with ChatGPT](https://github.com/SFitz911/nextwork-automating-daily-tasks-with-chatgpt) | 📝 |
+| [Build a job hunt agent with ChatGPT](https://github.com/SFitz911/nextwork-build-a-job-hunt-agent-with-chatgpt) | 📝 |
+| [Personalize Your ChatGPT](https://github.com/SFitz911/nextwork-personalize-your-chatgpt) | 📝 |
+| [Getting Started with Gemini](https://github.com/SFitz911/nextwork-getting-started-with-gemini) | 📝 |
+| [Build an Event Agent with Gemini](https://github.com/SFitz911/nextwork-build-an-event-agent-with-gemini) | 📝 |
+| [Study Smarter with Gemini Notebook](https://github.com/SFitz911/nextwork-study-smarter-with-gemini-notebook) | 📝 |
+| [Build a Smart Google Sheet with Gemini](https://github.com/SFitz911/nextwork-build-a-smart-google-sheet-with-gemini) | 📝 |
+| [Analyze Google Sheets Data with Gemini](https://github.com/SFitz911/nextwork-analyze-google-sheets-data-with-gemini) | 📝 |
+| [Gemini AI Email Assistant](https://github.com/SFitz911/nextwork-gemini-ai-email-assistant) | 📝 |
+| [Getting Started with Grok](https://github.com/SFitz911/nextwork-getting-started-with-grok) | 📝 |
+| [Build a business idea agent with Grok](https://github.com/SFitz911/nextwork-build-a-business-idea-agent-with-grok) | 📝 |
+| [Find Student Discounts with AI](https://github.com/SFitz911/nextwork-find-student-discounts-with-ai) | 📝 |
+| [Find Internships with AI](https://github.com/SFitz911/nextwork-find-internships-with-ai) | 📝 |
+
+</details>
+
+<details><summary><b>Content Creation</b> (7)</summary>
+
+| Project | Status |
+|---|---|
+| [Automating Brand Marketing with Gemini](https://github.com/SFitz911/nextwork-automating-brand-marketing-with-gemini) | 📝 |
+| [Automating AI updates on X with Grok](https://github.com/SFitz911/nextwork-automating-ai-updates-on-x-with-grok) | 📝 |
+| [Build an AI Content Agency with Grok Bot](https://github.com/SFitz911/nextwork-build-an-ai-content-agency-with-grok-bot) | 📝 |
+| [Edit Videos with AI](https://github.com/SFitz911/nextwork-edit-videos-with-ai) | 📝 |
+| [Edit Videos with Claude Code](https://github.com/SFitz911/nextwork-edit-videos-with-claude-code) | 📝 |
+| [Viral Carousels with Claude x Paper](https://github.com/SFitz911/nextwork-viral-carousels-with-claude-x-paper) | 📝 |
+| [Video Editing with Claude x Remotion](https://github.com/SFitz911/nextwork-video-editing-with-claude-x-remotion) | 📝 |
+
+</details>
+
+<details><summary><b>Design & Frontend</b> (2)</summary>
+
+| Project | Status |
+|---|---|
+| [Ship a Landing Page with v0 and Vercel](https://github.com/SFitz911/nextwork-ship-a-landing-page-with-v0-and-vercel) | 📝 |
+| [Build a Spotify Clone with Cursor](https://github.com/SFitz911/nextwork-build-a-spotify-clone-with-cursor) | 📝 |
 
 </details>
 
@@ -381,7 +484,7 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 
 </details>
 
-<details><summary><b>Cloud & AWS Networking</b> (8)</summary>
+<details><summary><b>Cloud & AWS Networking</b> (10)</summary>
 
 | Project | Status |
 |---|---|
@@ -393,14 +496,68 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 | [VPC Peering](https://github.com/SFitz911/nextwork-vpc-peering) | 🟡 |
 | [VPC Monitoring with Flow Logs](https://github.com/SFitz911/nextwork-vpc-monitoring-with-flow-logs) | 🟡 |
 | [Access S3 from a VPC](https://github.com/SFitz911/nextwork-access-s3-from-a-vpc) | 🟡 |
+| [VPC Endpoints](https://github.com/SFitz911/nextwork-vpc-endpoints) | 🟡 |
+| [Set Up An AWS Account](https://github.com/SFitz911/nextwork-set-up-an-aws-account) | 🟡 |
 
 </details>
 
-<details><summary><b>AWS Chatbots (Amazon Lex)</b> (1)</summary>
+<details><summary><b>Cloud & AWS Data & Serverless</b> (8)</summary>
+
+| Project | Status |
+|---|---|
+| [Aurora Database with EC2](https://github.com/SFitz911/nextwork-aurora-database-with-ec2) | 🟡 |
+| [Connect a Web App with Aurora](https://github.com/SFitz911/nextwork-connect-a-web-app-with-aurora) | 🟡 |
+| [Load Data into DynamoDB](https://github.com/SFitz911/nextwork-load-data-into-dynamodb) | 🟡 |
+| [Query Data with DynamoDB](https://github.com/SFitz911/nextwork-query-data-with-dynamodb) | 🟡 |
+| [Website Delivery with CloudFront](https://github.com/SFitz911/nextwork-website-delivery-with-cloudfront) | 🟡 |
+| [APIs with Lambda + API Gateway](https://github.com/SFitz911/nextwork-apis-with-lambda-plus-api-gateway) | 🟡 |
+| [Fetch Data with AWS Lambda](https://github.com/SFitz911/nextwork-fetch-data-with-aws-lambda) | 🟡 |
+| [Build a Three-Tier Web App](https://github.com/SFitz911/nextwork-build-a-three-tier-web-app) | 🟡 |
+
+</details>
+
+<details><summary><b>AWS Chatbots (Amazon Lex)</b> (6)</summary>
 
 | Project | Status |
 |---|---|
 | [Welcome to the Lex Chatbot series!](https://github.com/SFitz911/nextwork-welcome-to-the-lex-chatbot-series) | ✅ |
+| [Build a Chatbot with Amazon Lex](https://github.com/SFitz911/nextwork-build-a-chatbot-with-amazon-lex) | 🟡 |
+| [Add Custom Slots to a Lex Chatbot](https://github.com/SFitz911/nextwork-add-custom-slots-to-a-lex-chatbot) | 🟡 |
+| [Connect Amazon Lex with Lambda](https://github.com/SFitz911/nextwork-connect-amazon-lex-with-lambda) | 🟡 |
+| [Save User Info with a Lex Chatbot](https://github.com/SFitz911/nextwork-save-user-info-with-a-lex-chatbot) | 🟡 |
+| [Set Up Multiple Slots in a Lex Chatbot](https://github.com/SFitz911/nextwork-set-up-multiple-slots-in-a-lex-chatbot) | 🟡 |
+
+</details>
+
+<details><summary><b>Creative & Real-World AI Builds</b> (25)</summary>
+
+| Project | Status |
+|---|---|
+| [Build a Rail-Crossing Safety Sandbox](https://github.com/SFitz911/nextwork-build-a-rail-crossing-safety-sandbox) | 🟡 |
+| [Build a Mac Toolkit with Vorssaint](https://github.com/SFitz911/nextwork-build-a-mac-toolkit-with-vorssaint) | 📝 |
+| [Build a Vehicle Telemetry Decoder](https://github.com/SFitz911/nextwork-build-a-vehicle-telemetry-decoder) | ✅ |
+| [Find a Phone with Claude and Bluetooth](https://github.com/SFitz911/nextwork-find-a-phone-with-claude-and-bluetooth) | 📝 |
+| [Build a Robot That Feels a Lock](https://github.com/SFitz911/nextwork-build-a-robot-that-feels-a-lock) | 📝 |
+| [Design a 3D-Printable Bridge with AI](https://github.com/SFitz911/nextwork-design-a-3d-printable-bridge-with-ai) | 📝 |
+| [Audit Family Photo Privacy](https://github.com/SFitz911/nextwork-audit-family-photo-privacy) | 📝 |
+| [Fix Slow Wi-Fi with Claude Code](https://github.com/SFitz911/nextwork-fix-slow-wi-fi-with-claude-code) | 📝 |
+| [Audit Your Home Network with Claude Code](https://github.com/SFitz911/nextwork-audit-your-home-network-with-claude-code) | 📝 |
+| [Build a LEGO Robot with Claude Code](https://github.com/SFitz911/nextwork-build-a-lego-robot-with-claude-code) | 📝 |
+| [Build a Private DICOM Explorer](https://github.com/SFitz911/nextwork-build-a-private-dicom-explorer) | 📝 |
+| [Build a Claude Code Game Mod](https://github.com/SFitz911/nextwork-build-a-claude-code-game-mod) | 📝 |
+| [Rebuild a Street Problem in 3D](https://github.com/SFitz911/nextwork-rebuild-a-street-problem-in-3d) | 📝 |
+| [Build an AI Tennis Coach](https://github.com/SFitz911/nextwork-build-an-ai-tennis-coach) | 📝 |
+| [Create a Cancer Care Family Brief](https://github.com/SFitz911/nextwork-create-a-cancer-care-family-brief) | 📝 |
+| [Customize Your TV with Claude Code](https://github.com/SFitz911/nextwork-customize-your-tv-with-claude-code) | 📝 |
+| [Generate Your First Anatomy Figure](https://github.com/SFitz911/nextwork-generate-your-first-anatomy-figure) | 📝 |
+| [Build an MHS-Inspired Light Lab](https://github.com/SFitz911/nextwork-build-an-mhs-inspired-light-lab) | 📝 |
+| [Recover iPhone Photos with Claude Code](https://github.com/SFitz911/nextwork-recover-iphone-photos-with-claude-code) | 📝 |
+| [Create CNC Cut Files with Claude](https://github.com/SFitz911/nextwork-create-cnc-cut-files-with-claude) | 🟡 |
+| [Simulate a G-code Bookmark](https://github.com/SFitz911/nextwork-simulate-a-g-code-bookmark) | 🟡 |
+| [Explore an Allergy Antibody in 3D](https://github.com/SFitz911/nextwork-explore-an-allergy-antibody-in-3d) | 📝 |
+| [Play Music on Alexa with Claude Code](https://github.com/SFitz911/nextwork-play-music-on-alexa-with-claude-code) | 📝 |
+| [Build a Private Home Assistant Brain](https://github.com/SFitz911/nextwork-build-a-private-home-assistant-brain) | 📝 |
+| [Build a Rocket Money Clone (broke)](https://github.com/SFitz911/nextwork-build-a-rocket-money-clone-broke) | 📝 |
 
 </details>
 

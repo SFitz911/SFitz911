@@ -342,6 +342,21 @@ And with a name like Sean Patrick Fitzgerald, my favorite brew is naturally a Gu
 
 ---
 
+## 📚 Learning
+
+Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its own repo. They are learning work, kept separate from the production projects above, and grouped here by skill area.
+
+<!-- NEXTWORK-LEARNING:START -->
+### System Design & Kubernetes
+
+| Project | What I built | Status |
+|---|---|---|
+| [nextwork-url-shortener-system-design](https://github.com/SFitz911/nextwork-url-shortener-system-design) | URL shortener: Flask API + PostgreSQL + Redis cache-aside + rate limiting on Docker Compose | ✅ Completed |
+
+<!-- NEXTWORK-LEARNING:END -->
+
+---
+
 ## 📫 Connect With Me
 
 - **GitHub:** [SFitz911](https://github.com/SFitz911)

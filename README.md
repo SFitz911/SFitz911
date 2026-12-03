@@ -87,11 +87,8 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/). They are **pro
 <!-- NEXTWORK-LEARNING:START -->
 [![Browse the NextWork Learning Portfolio](https://img.shields.io/badge/NextWork_Learning_Portfolio-Open_the_docs_site-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://sfitz911.github.io/nextwork-portfolio/)
 
-**[Open the documentation site →](https://sfitz911.github.io/nextwork-portfolio/)** · Source index: [SFitz911/nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
+**[Open the documentation site →](https://sfitz911.github.io/nextwork-portfolio/)** · Source index: [SFitz911/nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio) · [NextWork profile](https://nextwork.ai/portfolio/build_a_rag_api_with_fastapi_sfitz9111)
 
-<!-- NEXTWORK-AI-PROFILE: add the public nextwork.ai profile URL here once it is available, then remove this comment.
-     Example: [NextWork profile](https://nextwork.ai/...)
--->
 
 **131 projects** in **16 skill areas** · ✅ 55 completed · 🟡 19 partially completed · 📝 57 documented only
 
@@ -158,7 +155,7 @@ I take part in the NextWork community and Build & Brew meetings in Houston — p
 
 - **GitHub:** [SFitz911](https://github.com/SFitz911)
 - **Products:** [Redfish Radar](https://redfishradar.com) · [FitzWave Media](https://fitzwavemedia.com)
-- **Learning portfolio:** [sfitz911.github.io/nextwork-portfolio](https://sfitz911.github.io/nextwork-portfolio/)
+- **Learning portfolio:** [sfitz911.github.io/nextwork-portfolio](https://sfitz911.github.io/nextwork-portfolio/) · [NextWork profile](https://nextwork.ai/portfolio/build_a_rag_api_with_fastapi_sfitz9111)
 - **Email:** [SFitz911@gmail.com](mailto:SFitz911@gmail.com)
 - **Location:** Huffman, Texas, USA
 - **Open to:** Collaboration, technical discussions, community projects, and opportunities to build useful software

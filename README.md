@@ -347,7 +347,7 @@ And with a name like Sean Patrick Fitzgerald, my favorite brew is naturally a Gu
 Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its own repo. They are learning work, kept separate from the production projects above, and grouped here by skill area.
 
 <!-- NEXTWORK-LEARNING:START -->
-**114 projects** · ✅ completed · 🟡 partially completed (needs a paid account, hardware, or a sign-in) · 📝 documented only · Full index: [nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
+**131 projects** · ✅ completed · 🟡 partially completed (part of the guide was substituted or skipped; each repo says what) · 📝 documented only (needs an account, hardware, or personal data) · Full index: [nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
 
 <details><summary><b>AI Agents & MCP</b> (4)</summary>
 
@@ -360,13 +360,16 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 
 </details>
 
-<details><summary><b>Claude Code</b> (7)</summary>
+<details><summary><b>Claude Code</b> (10)</summary>
 
 | Project | Status |
 |---|---|
 | [Build a Claude Video Research Agent](https://github.com/SFitz911/nextwork-build-a-claude-video-research-agent) | 📝 |
 | [Get Started with Claude Code](https://github.com/SFitz911/nextwork-get-started-with-claude-code) | 📝 |
 | [Explore Claude.ai, Code, and Cowork](https://github.com/SFitz911/nextwork-explore-claude-ai-code-and-cowork) | 📝 |
+| [Claude Code Skills Basics](https://github.com/SFitz911/nextwork-claude-code-skills-basics) | 🟡 |
+| [Set Up Claude Code's Status Line](https://github.com/SFitz911/nextwork-set-up-claude-codes-status-line) | 🟡 |
+| [Claude Code with Git Worktrees](https://github.com/SFitz911/nextwork-claude-code-with-git-worktrees) | 🟡 |
 | [Build a Jev Model Router for Claude Code](https://github.com/SFitz911/nextwork-build-a-jev-model-router-for-claude-code) | 📝 |
 | [Improve AI Answers with /grill-me](https://github.com/SFitz911/nextwork-improve-ai-answers-with-grill-me) | 📝 |
 | [Build an AI Second Brain with Claude Code](https://github.com/SFitz911/nextwork-build-an-ai-second-brain-with-claude-code) | 📝 |
@@ -391,16 +394,21 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 
 </details>
 
-<details><summary><b>AI Solutions Engineering</b> (8)</summary>
+<details><summary><b>AI Solutions Engineering</b> (13)</summary>
 
 | Project | Status |
 |---|---|
+| [First Steps in AI Solutions Engineering](https://github.com/SFitz911/nextwork-first-steps-in-ai-solutions-engineering) | 🟡 |
+| [Engineer Reliable AI Solutions](https://github.com/SFitz911/nextwork-engineer-reliable-ai-solutions) | 🟡 |
+| [Triage Incidents with LangGraph](https://github.com/SFitz911/nextwork-triage-incidents-with-langgraph) | 🟡 |
+| [Build a Resumable LangGraph Workflow](https://github.com/SFitz911/nextwork-build-a-resumable-langgraph-workflow) | 🟡 |
 | [Connect the Triage Workflow to Linear](https://github.com/SFitz911/nextwork-connect-the-triage-workflow-to-linear) | 📝 |
 | [Build an AI Triage Control Room](https://github.com/SFitz911/nextwork-build-an-ai-triage-control-room) | 📝 |
 | [Deploy Linear Triage to Cloud Run](https://github.com/SFitz911/nextwork-deploy-linear-triage-to-cloud-run) | 📝 |
 | [Observe Agent Workflows with Langfuse](https://github.com/SFitz911/nextwork-observe-agent-workflows-with-langfuse) | 📝 |
 | [Use Linear and GitHub to Ship AI Fixes](https://github.com/SFitz911/nextwork-use-linear-and-github-to-ship-ai-fixes) | 📝 |
 | [Route AI Requests with LiteLLM](https://github.com/SFitz911/nextwork-route-ai-requests-with-litellm) | 📝 |
+| [Build a Custom Agent Harness](https://github.com/SFitz911/nextwork-build-a-custom-agent-harness) | 🟡 |
 | [Run a Stateful Agent on Agent Substrate](https://github.com/SFitz911/nextwork-run-a-stateful-agent-on-agent-substrate) | 📝 |
 | [Build a Jev-Gated Inbox Autopilot](https://github.com/SFitz911/nextwork-build-a-jev-gated-inbox-autopilot) | 📝 |
 
@@ -412,6 +420,28 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 |---|---|
 | [Run Ollama On Your Own Machine](https://github.com/SFitz911/nextwork-run-ollama-on-your-own-machine) | ✅ |
 | [Build a RAG API with FastAPI](https://github.com/SFitz911/nextwork-build-a-rag-api-with-fastapi) | ✅ |
+
+</details>
+
+<details><summary><b>Prompt Engineering</b> (4)</summary>
+
+| Project | Status |
+|---|---|
+| [ChatGPT Prompting Hack](https://github.com/SFitz911/nextwork-chatgpt-prompting-hack) | 🟡 |
+| [Prompt Engineering for Research](https://github.com/SFitz911/nextwork-prompt-engineering-for-research) | 🟡 |
+| [Prompt Engineer a Lesson Plan](https://github.com/SFitz911/nextwork-prompt-engineer-a-lesson-plan) | 🟡 |
+| [Prompt Engineering for Healthcare](https://github.com/SFitz911/nextwork-prompt-engineering-for-healthcare) | 🟡 |
+
+</details>
+
+<details><summary><b>AI Security</b> (4)</summary>
+
+| Project | Status |
+|---|---|
+| [Do this before downloading any MCP or Skill](https://github.com/SFitz911/nextwork-do-this-before-downloading-any-mcp-or-skill) | 🟡 |
+| [Set Up Claude Code Guardrails](https://github.com/SFitz911/nextwork-set-up-claude-code-guardrails) | 🟡 |
+| [Claude Guardrail: NVIDIA SkillSpector](https://github.com/SFitz911/nextwork-claude-guardrail-nvidia-skillspector) | 🟡 |
+| [AI Security Scanner for Python](https://github.com/SFitz911/nextwork-ai-security-scanner-for-python) | 🟡 |
 
 </details>
 
@@ -437,7 +467,7 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 
 </details>
 
-<details><summary><b>Content Creation</b> (7)</summary>
+<details><summary><b>Content Creation</b> (8)</summary>
 
 | Project | Status |
 |---|---|
@@ -446,6 +476,7 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 | [Build an AI Content Agency with Grok Bot](https://github.com/SFitz911/nextwork-build-an-ai-content-agency-with-grok-bot) | 📝 |
 | [Edit Videos with AI](https://github.com/SFitz911/nextwork-edit-videos-with-ai) | 📝 |
 | [Edit Videos with Claude Code](https://github.com/SFitz911/nextwork-edit-videos-with-claude-code) | 📝 |
+| [Build a Blog Writing Crew with CrewAI](https://github.com/SFitz911/nextwork-build-a-blog-writing-crew-with-crewai) | ✅ |
 | [Viral Carousels with Claude x Paper](https://github.com/SFitz911/nextwork-viral-carousels-with-claude-x-paper) | 📝 |
 | [Video Editing with Claude x Remotion](https://github.com/SFitz911/nextwork-video-editing-with-claude-x-remotion) | 📝 |
 

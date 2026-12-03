@@ -349,6 +349,8 @@ Hands-on practice projects from [NextWork](https://nextwork.ai/), each in its ow
 <!-- NEXTWORK-LEARNING:START -->
 **131 projects** · ✅ completed · 🟡 partially completed (part of the guide was substituted or skipped; each repo says what) · 📝 documented only (needs an account, hardware, or personal data) · Full index: [nextwork-portfolio](https://github.com/SFitz911/nextwork-portfolio)
 
+### 👉 [**Browse all the documentation on the NextWork Learning site**](https://sfitz911.github.io/nextwork-portfolio/)
+
 <details><summary><b>AI Agents & MCP</b> (4)</summary>
 
 | Project | Status |
